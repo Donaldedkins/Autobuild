@@ -1,27 +1,3 @@
 plugins {
-    id("com.android.application")
-}
-
-android {
-    namespace = "com.example.autobuild"
-    compileSdk = 36
-
-    defaultConfig {
-        applicationId = "com.example.autobuild"
-        minSdk = 24
-        targetSdk = 36
-        versionCode = 1
-        versionName = "1.0"
-    }
-
-    buildTypes {
-        release {
-            isMinifyEnabled = false
-        }
-    }
-
-    compileOptions {
-        sourceCompatibility = JavaVersion.VERSION_17
-        targetCompatibility = JavaVersion.VERSION_17
-    }
+    id("com.android.application") version "8.9.1" apply false
 }
